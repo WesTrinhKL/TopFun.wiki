@@ -29,7 +29,7 @@
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
-| currentRank| integer |  not null, PK|
+| currentRank| integer |  not null|
 | title | string |  not null|
 | content | string |  not null|
 | imageLink| string |  not null|

@@ -29,7 +29,10 @@
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
+| currentRank| integer |  not null, PK|
+| title | string |  not null|
 | content | string |  not null|
+| imageLink| string |  not null|
 | listId| integer |  not null, FK|
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|

@@ -1,3 +1,3 @@
 Welcome to the TopFun wiki!
 
-TopFun is an application for listing, viewing and sharing your favorite things in life like "my 20 favorite foods", or making a top tier list like "top 10 anime betrayals" or "My Top 10 NBA players", or maybe you just want to share a list of resources that you want others to know about or to keep track of like "best 10 Algorithm books/resources". It's an all in one for fun application to just list what's on your mind.
+TopFun is an application for listing, viewing and sharing your favorite things in life like "my 20 favorite foods", or making a top tier list like "Top 10 anime betrayals" or "My Top 10 NBA players", or maybe you just want to share a list of resources that you want others to know about or to keep track of like "best 10 Algorithm books/resources". It's an all in one for fun application to just list what's on your mind.

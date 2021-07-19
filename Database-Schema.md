@@ -57,6 +57,7 @@
 ## Favorite
 | Column | Datatype | Details |
 | --- | ----------- | --------|
+| id | integer |  not null, PK|
 | listId | integer |  not null, FK|
 | userId | integer |  not null, FK|
 | createdAt| datetime| not null|

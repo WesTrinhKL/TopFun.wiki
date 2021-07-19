@@ -38,6 +38,10 @@
   * Cannot follow a user unless logged in.
   * Cannot favorite (star) a list unless logged in.
   * Cannot like a list unless logged in.
+* List item card will contain:
+  * an image
+  * description
+  * link (optional)
 
 ## List Genre
 * A list will have a main category or genre that it can be tagged under (i.e. "basketball", "manga", "React", "Software Engineering Resources" ,etc.)

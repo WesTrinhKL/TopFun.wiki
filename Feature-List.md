@@ -45,9 +45,9 @@
   * link (optional)
 
 
-## List Genre
+## List Genre/Album
 * A list will have a main category or genre that it can be tagged under (i.e. "basketball", "manga", "React", "Software Engineering Resources" ,etc.)
-* So a list item belongs to a list, and a list belongs under a list genre.
+* So a list item belongs to a list, and a list belongs under a list genre / album.
 
 ## Likes 
 * For liking a list, logged in users can do the following

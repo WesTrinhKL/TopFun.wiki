@@ -1,8 +1,5 @@
 # Features MVP
 
-## Hosting on Heroku
-*The application will be able to be deployed and will be serviceable through Heroku.
-
 ## Sign up / Login / User Authentication 
 * The application's users will be able to sign up with a username, email and password.
 * Usernames will be unique, meaning no one else can have the same username (validations are set in place to ensure this).

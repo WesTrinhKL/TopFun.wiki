@@ -45,10 +45,11 @@
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
 | categoryType| string |  not null|
-| listID| integer |  not null, FK|
+| listId| integer |  not null, FK|
+| userId| integer |  not null, FK|
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
-
+*`listId` references `Lists` table
 *`userId` references `Users` table
 ***
 ## Likes

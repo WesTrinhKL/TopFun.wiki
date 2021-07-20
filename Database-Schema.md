@@ -39,7 +39,17 @@
 
 *`listId` references `Lists` table
 
+***
+## Categories
+| Column | Datatype | Details |
+| --- | ----------- | --------|
+| id | integer |  not null, PK|
+| categoryType| string |  not null|
+| listID| integer |  not null, FK|
+| createdAt| datetime| not null|
+| updatedAt| datetime| not null|
 
+*`userId` references `Users` table
 ***
 ## Likes
 | Column | Datatype | Details |

@@ -16,7 +16,7 @@
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
 | title | string |  not null|
-| coverPhoto | png |  not null|
+| coverPhotoLink | string |  not null|
 | description| string |  not null|
 | userId| integer |  not null, FK|
 | createdAt| datetime| not null|
